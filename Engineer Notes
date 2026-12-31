@@ -1,0 +1,9 @@
+In this lab I deployed one switch a Cisco Catalyst 2960 and one PC.
+I then connected the two using a Cat 5 Ethernet cable straight-through.
+I then configured the switch interface to run vlan 1 using the command "interface vlan 1"
+I then configured an IP address to the switch "192.168.1.250 with a subnet mask of 255.255.255.0
+I then configured no shutdown placing the interface into an up state.
+
+
+For the PC I configured an IP address of 192.168.1.2 with a subnet mask of 255.255.255.0
+I then was able to make a successful connection.
